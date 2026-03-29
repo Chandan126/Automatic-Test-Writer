@@ -5,7 +5,6 @@ from app.services.db_service import DatabaseService
 from app.models.project import Project
 from app.schemas.project import ProjectCreate, ProjectRead
 from app.db import get_session
-from fastapi import HTTPException
 
 router = APIRouter()
 
